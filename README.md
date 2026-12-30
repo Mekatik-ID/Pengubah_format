@@ -11,11 +11,6 @@ Aplikasi Windows untuk mengubah JPG menjadi PDF **tanpa kompres ulang**. Data JP
 - Mengikuti orientasi EXIF foto HP
 - Berjalan offline, file tidak diunggah ke mana pun
 
-## Cara pakai
-1. Unduh `JPG_ke_PDF.exe` dari halaman **Releases**.
-2. Jalankan, lalu tambahkan file JPG.
-3. Klik **BUAT PDF**.
-
 Butuh Windows dengan .NET Framework 4.x. Karena aplikasi belum ditandatangani, SmartScreen mungkin muncul.
 
 Tersedia juga `JPG_ke_PDF.bat`, versi PowerShell dengan tampilan sederhana.
